@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platinum — услуги</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <a href="index.html" class="topbar__brand">Platinum</a>
+  <div class="lang">
+    <button class="lang__btn" id="langBtn" aria-haspopup="true" aria-expanded="false"><span id="langLabel">RU</span> <i class="chev"></i></button>
+    <ul class="lang__list" id="langList">
+      <li><button data-lang="ru">RU</button></li>
+      <li><button data-lang="en">EN</button></li>
+    </ul>
+  </div>
+  <a href="index.html" class="topbar__logo" data-i18n="logo">PLATINUM<br>ГОСТЕВОЙ ДОМ</a>
+  <button class="menu-btn" id="openMenu" data-i18n-aria="aria_open" aria-label="Открыть меню"><span data-i18n="menu">МЕНЮ</span><span class="burger"></span></button>
+</header>
+
+<nav class="menu" id="menu" aria-hidden="true">
+  <button class="menu__close" id="closeMenu"><span data-i18n="close">ЗАКРЫТЬ</span><span class="cross"></span></button>
+  <ul class="menu__col menu__side">
+    <li style="--i:0"><a href="index.html#services" data-i18n="m_services">Услуги</a></li>
+    <li style="--i:1"><a href="index.html#contacts" data-i18n="m_contacts">Контакты</a></li>
+  </ul>
+  <ul class="menu__col menu__main">
+    <li style="--i:1"><a href="index.html#about"><span data-i18n="m_about">О доме</span><i class="arrow"></i></a></li>
+    <li style="--i:2"><a href="index.html#active"><span data-i18n="m_active">Активный отдых</span><i class="arrow"></i></a></li>
+    <li style="--i:3"><a href="index.html#spa"><span data-i18n="m_spa">Спа и бассейн</span><i class="arrow"></i></a></li>
+    <li style="--i:4"><a href="index.html#roof"><span data-i18n="m_roof">Отдых на крыше</span><i class="arrow"></i></a></li>
+    <li style="--i:5"><a href="index.html#kids"><span data-i18n="m_kids">Детям</span><i class="arrow"></i></a></li>
+    <li style="--i:6"><a href="index.html#rooms"><span data-i18n="m_rooms">Номера</span><i class="arrow"></i></a></li>
+  </ul>
+  <div class="menu__col menu__info">
+    <p class="menu__logo" data-i18n="logo">PLATINUM<br>ГОСТЕВОЙ ДОМ</p>
+    <p data-i18n="address">ул. Череповецкая, 12/62, мкр. Якорная щель, Сочи · +7 (862) 000-00-00</p>
+    <p>info@platinum.example</p>
+  </div>
+</nav>
+
+<section class="page-hero" id="pageHero">
+  <div class="page-hero__img" id="svImg"></div>
+  <div class="page-hero__shade"></div>
+  <div class="page-hero__inner wrap">
+    <a class="back" href="index.html#services" data-i18n="back">← Все услуги</a>
+    <h1 id="svTitle"></h1>
+  </div>
+</section>
+
+<section class="wrap service">
+  <p class="reveal" id="svText"></p>
+  <aside>
+    <h3 data-i18n="facts_h">Коротко</h3>
+    <ul id="svFacts"></ul>
+  </aside>
+</section>
+
+<section class="wrap other">
+  <h2 class="reveal" data-i18n="other_h">Другие услуги</h2>
+  <div class="other__list" id="svOther"></div>
+</section>
+
+<footer class="footer">
+  <p class="footer__logo" data-i18n="logo2">PLATINUM ГОСТЕВОЙ ДОМ</p>
+  <p data-i18n="address">ул. Череповецкая, 12/62, мкр. Якорная щель, Сочи · +7 (862) 000-00-00</p>
+  <p class="footer__small">© 2026 Platinum</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

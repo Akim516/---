@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platinum — гостевой дом, Сочи</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <a href="#top" class="topbar__brand">Platinum</a>
+  <div class="lang">
+    <button class="lang__btn" id="langBtn" aria-haspopup="true" aria-expanded="false"><span id="langLabel">RU</span> <i class="chev"></i></button>
+    <ul class="lang__list" id="langList">
+      <li><button data-lang="ru">RU</button></li>
+      <li><button data-lang="en">EN</button></li>
+    </ul>
+  </div>
+  <a href="#top" class="topbar__logo" data-i18n="logo">PLATINUM<br>ГОСТЕВОЙ ДОМ</a>
+  <button class="menu-btn" id="openMenu" data-i18n-aria="aria_open" aria-label="Открыть меню"><span data-i18n="menu">МЕНЮ</span><span class="burger"></span></button>
+</header>
+
+<nav class="menu" id="menu" aria-hidden="true">
+  <button class="menu__close" id="closeMenu"><span data-i18n="close">ЗАКРЫТЬ</span><span class="cross"></span></button>
+  <ul class="menu__col menu__side">
+    <li style="--i:0"><a href="#services" data-i18n="m_services">Услуги</a></li>
+    <li style="--i:1"><a href="#contacts" data-i18n="m_contacts">Контакты</a></li>
+  </ul>
+  <ul class="menu__col menu__main">
+    <li style="--i:1"><a href="#about"><span data-i18n="m_about">О доме</span><i class="arrow"></i></a></li>
+    <li style="--i:2"><a href="#active"><span data-i18n="m_active">Активный отдых</span><i class="arrow"></i></a></li>
+    <li style="--i:3"><a href="#spa"><span data-i18n="m_spa">Спа и бассейн</span><i class="arrow"></i></a></li>
+    <li style="--i:4"><a href="#roof"><span data-i18n="m_roof">Отдых на крыше</span><i class="arrow"></i></a></li>
+    <li style="--i:5"><a href="#kids"><span data-i18n="m_kids">Детям</span><i class="arrow"></i></a></li>
+    <li style="--i:6"><a href="#rooms"><span data-i18n="m_rooms">Номера</span><i class="arrow"></i></a></li>
+  </ul>
+  <div class="menu__col menu__info">
+    <p class="menu__logo" data-i18n="logo">PLATINUM<br>ГОСТЕВОЙ ДОМ</p>
+    <p data-i18n="address">ул. Череповецкая, 12/62, мкр. Якорная щель, Сочи · +7 (862) 000-00-00</p>
+    <p>info@platinum.example</p>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="auto"
+         disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" poster="video/poster.jpg">
+    <source src="video/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero__shade"></div>
+  <div class="hero__top" id="heroTop">
+    <div class="hero__text">
+      <p class="hero__small">Platinum</p>
+      <h1 data-i18n="h1">ГОСТЕВОЙ ДОМ<br>PLATINUM</h1>
+      <p class="hero__city" data-i18n="city">Сочи</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap intro" id="about">
+  <h2 class="reveal" data-i18n="about_h">Гостевой дом у моря</h2>
+  <p class="reveal" data-i18n="about_p">Platinum — гостевой дом в Сочи, в микрорайоне Якорная щель. Спорт, спа, бассейн и площадки для всей семьи собраны на одной территории, а до моря можно дойти пешком.</p>
+  <div class="keyfacts">
+    <div><span data-i18n="k_sea">До моря</span><b data-i18n="k_sea_v">1400–1500 м</b></div>
+    <div><span data-i18n="k_area">Район</span><b data-i18n="k_area_v">Якорная щель</b></div>
+  </div>
+</section>
+
+<section class="wrap services" id="services">
+  <h2 class="reveal" data-i18n="svc_h">Услуги и отдых</h2>
+  <div class="sub" id="active">
+    <div class="sub__head">
+      <h3 class="reveal" data-i18n="sub1_h">Активный отдых</h3>
+      <p class="reveal" data-i18n="sub1_p">Спорт и игры на любой вкус: от тренажёров до командных матчей.</p>
+    </div>
+    <div class="cards" data-ids="gym,billiards,sport"></div>
+  </div>
+  <div class="sub" id="spa">
+    <div class="sub__head">
+      <h3 class="reveal" data-i18n="sub2_h">Спа и бассейн</h3>
+      <p class="reveal" data-i18n="sub2_p">Место, чтобы расслабиться после пляжа и тренировок.</p>
+    </div>
+    <div class="cards" data-ids="spa,pool"></div>
+  </div>
+  <div class="sub" id="roof">
+    <div class="sub__head">
+      <h3 class="reveal" data-i18n="sub3_h">Отдых на крыше</h3>
+      <p class="reveal" data-i18n="sub3_p">Вид на окрестности с высоты.</p>
+    </div>
+    <div class="cards" data-ids="roof"></div>
+  </div>
+  <div class="sub" id="kids">
+    <div class="sub__head">
+      <h3 class="reveal" data-i18n="sub4_h">Детям</h3>
+      <p class="reveal" data-i18n="sub4_p">Безопасное место для игр на свежем воздухе.</p>
+    </div>
+    <div class="cards" data-ids="kids"></div>
+  </div>
+</section>
+
+<section class="wrap split" id="rooms">
+  <div class="split__img img-2"></div>
+  <div class="split__text">
+    <h2 class="reveal" data-i18n="rooms_h">Номера</h2>
+    <p class="reveal" data-i18n="rooms_p">Уютные номера для отдыха семьёй или компанией. После моря, бассейна и спорта здесь можно спокойно выспаться и набраться сил.</p>
+  </div>
+</section>
+
+<section class="wrap contacts" id="contacts">
+  <h2 class="reveal" data-i18n="ct_h">Как нас найти</h2>
+  <div class="keyfacts keyfacts--3">
+    <div><span data-i18n="ct_addr">Адрес</span><b data-i18n="addr_full">ул. Череповецкая, 12/62, микрорайон Якорная щель, Сочи</b></div>
+    <div><span data-i18n="k_sea">До моря</span><b data-i18n="k_sea_v">1400–1500 м</b></div>
+    <div><span data-i18n="ct_mail">Почта</span><b>info@platinum.example</b></div>
+  </div>
+  <a class="link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=Сочи, Череповецкая улица 12/62" data-i18n="ct_map">Показать на карте</a>
+</section>
+
+<footer class="footer">
+  <p class="footer__logo" data-i18n="logo2">PLATINUM ГОСТЕВОЙ ДОМ</p>
+  <p data-i18n="address">ул. Череповецкая, 12/62, мкр. Якорная щель, Сочи · +7 (862) 000-00-00</p>
+  <p class="footer__small">© 2026 Platinum</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
